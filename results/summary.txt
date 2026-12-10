@@ -1,0 +1,37 @@
+======================================================================
+ E-101 CRUDE PREHEAT EXCHANGER - FOULING STUDY SUMMARY
+======================================================================
+ Data analysed                 : 365 days
+ Heat-balance error (valid)    : 1.30 % mean
+ Days rejected (> 5 % error)    : 13  [34, 60, 61, 62, 63, 64, 130, 161, 191, 227, 280, 281, 282]
+ Cleaning(s) detected on day   : [200]
+ U clean (design) / U worst    : 424 / 328 W/m2.K
+ Ignoring flow effect on U would over-state Rf by 2.8e-4 m2.K/W
+   during the throughput cut (false fouling alarm)
+
+ Kern-Seaton fouling model  Rf(t) = Rf_inf (1 - exp(-t/tau))
+   Rf_inf = (6.17 +/- 0.24)e-4 m2.K/W
+   tau    = 188 +/- 10 days          R^2 = 0.964
+
+ Penalty of fouling over the year (actual operation)
+   Avg. furnace inlet temp loss : 2.7 degC
+   Extra furnace fuel           : 567 tonnes
+   Extra fuel cost              : Rs 2.72 crore
+   Extra CO2 emitted            : 1,785 tonnes
+
+ Cleaning-schedule optimisation
+   Cleaning cost assumed        : Rs 60 lakh per cleaning
+   OPTIMUM cleaning interval    : every 132 days
+   Avg cost @ optimum           : Rs 104.1 thousand/day
+   Avg cost @ yearly cleaning   : Rs 129.9 thousand/day
+   SAVING vs yearly cleaning    : Rs 0.94 crore/year (one exchanger)
+   CO2 reduction                : 1,313 tonnes/year
+
+ Sensitivity (optimum interval, days)
+   Fuel Rs 36/kg : 102 d @ Rs 30 lakh  ...  237 d @ Rs 100 lakh per cleaning
+   Fuel Rs 48/kg : 86 d @ Rs 30 lakh  ...  189 d @ Rs 100 lakh per cleaning
+   Fuel Rs 60/kg : 75 d @ Rs 30 lakh  ...  161 d @ Rs 100 lakh per cleaning
+
+ STATUS on day 364: 164 days since last cleaning, Rf = 3.5e-4 m2.K/W
+   -> OVERDUE by 32 days -> plan cleaning at next opportunity
+======================================================================

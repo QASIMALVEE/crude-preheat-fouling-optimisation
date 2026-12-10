@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# personal interview notes - not for the public repo
+INTERVIEW_GUIDE.md
